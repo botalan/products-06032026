@@ -13,3 +13,7 @@ Route::get('/about', function () {
 Route::get('/info', function () {
     return view('info');
 });
+
+Route::get('/skats', function () {
+    return view('skats');
+});
